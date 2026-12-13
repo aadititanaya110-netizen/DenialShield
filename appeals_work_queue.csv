@@ -1,0 +1,8 @@
+claim_id,encounter_id,original_cpt_code,charge_amount,denial_code,denial_category,denial_description,root_cause_category,preventability_status,deadline_date,evidence_status,days_remaining,urgency_score,urgency_flag,financial_value_score,financial_value_basis,evidence_readiness_score,final_priority_score,assigned_team
+TEST-01-TOP,ENC-901,27447,2400.0,CO-50,,,Documentation,,2026-12-20,Verified,5.0,95.0,Critical (<15 Days),100.0,"High Value (>=$1,000)",100.0,98.25,Appeals
+CLM-1004,ENC-504,45378,890.0,CO-50,Documentation,Non-covered service due to medical necessity ,Documentation,Preventable,2026-12-28,Verified,13.0,95.0,Critical (<15 Days),75.0,Medium-High ($500-$999),100.0,87.0,Appeals
+CLM-1006,ENC-506,99215,520.0,CO-197,,Precertification/authorization absent,Authorization,Preventable,2026-12-20,Pending,5.0,95.0,Critical (<15 Days),75.0,Medium-High ($500-$999),30.0,73.0,Appeals
+TEST-03-NO-AMT,ENC-903,45378,,CO-197,,,Authorization,,2026-12-24,Partial,9.0,95.0,Critical (<15 Days),55.0,Unknown Amount - Flagged for Valuation,60.0,70.0,Appeals
+CLM-1001,ENC-501,99214,450.0,CO-16,Documentation,Claim lacks information needed for adjudication ,Documentation,Preventable,2027-01-10,Verified,26.0,75.0,High (16-30 Days),50.0,Moderate ($250-$499),100.0,68.75,Appeals
+TEST-04-LOW-URG,ENC-904,99213,150.0,CO-16,,,Documentation,,2026-12-18,Missing,3.0,95.0,Critical (<15 Days),25.0,Low (<$250),10.0,46.5,Appeals
+CLM-1009,ENC-509,90837,300.0,PR-96,,Non-covered charge due to patient policy exclusion,Unresolved,Non-Preventable,2027-03-01,Missing,76.0,25.0,Standard (>60 Days),50.0,Moderate ($250-$499),10.0,33.25,Appeals

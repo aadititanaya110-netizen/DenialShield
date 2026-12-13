@@ -1,0 +1,5 @@
+claim_id,denial_code,denial_description 
+CLM-1001,CO-16,Claim lacks information needed for adjudication 
+CLM-1002,CO-27,Expenses incurred after coverage terminated 
+CLM-1003,CO-97,Benefit is included in payment for another service 
+CLM-1004,CO-50,Non-covered service due to medical necessity 

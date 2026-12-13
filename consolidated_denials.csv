@@ -1,0 +1,5 @@
+claim_id,encounter_id,original_cpt_code,charge_amount,denial_code,denial_category,denial_description
+CLM-1001,ENC-501,99214,450.0,CO-16,Documentation,Claim lacks information needed for adjudication 
+CLM-1002,ENC-502,27447,1250.0,CO-27,Eligibility,Expenses incurred after coverage terminated 
+CLM-1003,ENC-503,93000,320.0,CO-97,Coding Error,Benefit is included in payment for another service 
+CLM-1004,ENC-504,45378,890.0,CO-50,Documentation,Non-covered service due to medical necessity 

@@ -1,0 +1,8 @@
+claim_id,payer,medical_specialty,team_route,denied_amount,recovered_amount,outcome_status,resolution_days
+CLM-0981,BlueCross BlueShield,Orthopedics,Appeals,1850.0,1850.0,Overturned - Paid,14
+CLM-0982,Aetna,Cardiology,Coding,640.0,640.0,Corrected & Paid,9
+CLM-0983,UnitedHealthcare,Internal Medicine,Billing,420.0,380.0,Partial Recovery,18
+CLM-0984,Medicare Part B,Gastroenterology,Appeals,1120.0,0.0,Upheld - Written Off,32
+CLM-0985,Cigna,Emergency Medicine,Appeals,980.0,980.0,Overturned - Paid,11
+CLM-0986,Humana,Behavioral Health,Billing,310.0,0.0,Upheld - Policy Exclusion,21
+CLM-0987,BlueCross BlueShield,Cardiothoracic Surgery,Coding,4100.0,3690.0,Corrected & Paid,15

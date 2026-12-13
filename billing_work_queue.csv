@@ -1,0 +1,4 @@
+claim_id,encounter_id,original_cpt_code,charge_amount,denial_code,denial_category,denial_description,root_cause_category,preventability_status,deadline_date,evidence_status,days_remaining,urgency_score,urgency_flag,financial_value_score,financial_value_basis,evidence_readiness_score,final_priority_score,assigned_team
+CLM-1002,ENC-502,27447,1250.0,CO-27,Eligibility,Expenses incurred after coverage terminated ,Eligibility,Preventable,2026-12-22,Verified,7.0,95.0,Critical (<15 Days),100.0,"High Value (>=$1,000)",100.0,98.25,Billing
+CLM-1008,ENC-508,99284,950.0,CO-29,,The time limit for filing has expired,Filing Deadline,Preventable,2026-12-16,Missing,1.0,95.0,Critical (<15 Days),75.0,Medium-High ($500-$999),10.0,69.0,Billing
+CLM-1007,ENC-507,71046,210.0,CO-18,,Exact duplicate claim/service,Duplicate,Preventable,2027-02-05,Verified,52.0,50.0,Moderate (31-60 Days),25.0,Low (<$250),100.0,48.75,Billing

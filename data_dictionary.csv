@@ -1,0 +1,12 @@
+column_name,type,description
+claim_id,string,Unique insurance claim identifier
+encounter_id,string,Patient visit/encounter reference ID
+original_cpt_code,integer,Billed CPT procedure code
+charge_amount,float,Gross billed dollar amount (NaN flagged for manual valuation)
+denial_code,string,"Standard CARC adjustment reason code (e.g., CO-16, CO-97, CO-197)"
+root_cause_category,string,"Mapped operational root cause (Coding, Documentation, Eligibility, Authorization, Duplicate, Filing Deadline)"
+preventability_status,string,Preventable vs. Non-Preventable operational classification
+days_remaining,float,Calendar days remaining until payer appeal/filing deadline
+evidence_status,string,"Documentation readiness state (Verified, Partial, Pending, Missing)"
+final_priority_score,float,Weighted rework score: 45% financial basis + 35% urgency + 20% evidence readiness
+assigned_team,string,"Routed work queue owner (Coding, Billing, Appeals)"

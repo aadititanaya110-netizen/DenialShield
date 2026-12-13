@@ -1,0 +1,9 @@
+claim_id,encounter_id,original_cpt_code,charge_amount,denial_code,denial_category,denial_description,root_cause_category,preventability_status
+CLM-1001,ENC-501,99214,450.0,CO-16,Documentation,Claim lacks information needed for adjudication ,Documentation,Preventable
+CLM-1002,ENC-502,27447,1250.0,CO-27,Eligibility,Expenses incurred after coverage terminated ,Eligibility,Preventable
+CLM-1003,ENC-503,93000,320.0,CO-97,Coding Error,Benefit is included in payment for another service ,Coding,Preventable
+CLM-1004,ENC-504,45378,890.0,CO-50,Documentation,Non-covered service due to medical necessity ,Documentation,Preventable
+CLM-1006,ENC-506,99215,520.0,CO-197,,Precertification/authorization absent,Authorization,Preventable
+CLM-1007,ENC-507,71046,210.0,CO-18,,Exact duplicate claim/service,Duplicate,Preventable
+CLM-1008,ENC-508,99284,950.0,CO-29,,The time limit for filing has expired,Filing Deadline,Preventable
+CLM-1009,ENC-509,90837,300.0,PR-96,,Non-covered charge due to patient policy exclusion,Unresolved,Non-Preventable

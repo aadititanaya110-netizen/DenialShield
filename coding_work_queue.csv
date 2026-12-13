@@ -1,0 +1,4 @@
+claim_id,encounter_id,original_cpt_code,charge_amount,denial_code,denial_category,denial_description,root_cause_category,preventability_status,deadline_date,evidence_status,days_remaining,urgency_score,urgency_flag,financial_value_score,financial_value_basis,evidence_readiness_score,final_priority_score,assigned_team
+TEST-02-NO-DATE,ENC-902,99215,1100.0,CO-11,,,Coding,,,Verified,,50.0,Missing Deadline - Manual Audit,100.0,"High Value (>=$1,000)",100.0,82.5,Coding
+TEST-05-HIGH-DEF,ENC-905,33533,3500.0,CO-4,,,Coding,,2027-03-15,Pending,90.0,25.0,Standard (>60 Days),100.0,"High Value (>=$1,000)",30.0,59.75,Coding
+CLM-1003,ENC-503,93000,320.0,CO-97,Coding Error,Benefit is included in payment for another service ,Coding,Preventable,2027-01-25,Partial,41.0,50.0,Moderate (31-60 Days),50.0,Moderate ($250-$499),60.0,52.0,Coding
